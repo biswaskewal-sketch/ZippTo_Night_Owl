@@ -1,0 +1,5 @@
+metric,value
+Total orders with valid timing,316981.0
+On-time orders,214986.0
+Late orders,101995.0
+On-time delivery percentage,67.82

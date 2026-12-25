@@ -1,0 +1,3 @@
+experiment_group,customers,avg_historical_orders,avg_historical_gmv,avg_historical_aov,avg_historical_night_orders
+control,20902,3.4141230504257964,1972.910631996938,496.15512307847035,0.0
+free_delivery,21098,3.40757417764717,1961.779444971087,499.7837150840433,0.0
