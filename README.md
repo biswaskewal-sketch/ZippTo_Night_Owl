@@ -1,39 +1,55 @@
 # ZippTo Night Owl – Data Analytics Project
 
 ## Project Overview
-This project analyzes food delivery business data to understand customer ordering behavior, revenue patterns, night-time orders, and the impact of free delivery.
+ZippTo Night Owl is an end-to-end Python Data Analytics project focused on understanding customer ordering behaviour, night-time delivery operations, revenue performance, and the business impact of free delivery.
+
+The project analyzes food delivery transaction data to identify business opportunities and provide data-driven recommendations.
 
 ## Objectives
-- Analyze day and night ordering patterns.
-- Calculate Average Order Value (AOV).
-- Understand customer purchasing behavior.
-- Evaluate the impact of free delivery.
-- Perform business and statistical analysis.
-- Provide data-driven business recommendations.
+- Analyze day vs. night ordering behaviour.
+- Understand revenue and Average Order Value (AOV).
+- Evaluate delivery performance.
+- Analyze cancellations and refunds.
+- Study customer purchasing behaviour.
+- Evaluate free delivery experiments.
+- Provide actionable business recommendations.
 
-## Technologies Used
+## Tools & Technologies
 - Python
 - Pandas
-- NumPy
 - Matplotlib
 - Data Analysis
 - Data Visualization
 - Statistical Analysis
+- Git & GitHub
 
 ## Project Structure
 - `data/` – Raw datasets
-- `output/` – Cleaned data and analysis results
 - `src/` – Python analysis scripts
-- `reports/` – Final project report and charts
+- `output/` – Analysis results
+- `reports/charts/` – Data visualization charts
+- `reports/` – Final project report
 
 ## Key Findings
 - Night orders represent approximately 16.89% of delivered orders.
-- Night AOV: ₹475.08.
-- Day AOV: ₹575.30.
-- Free delivery increased GMV per customer by approximately ₹46.57.
+- Night AOV: ₹475.08
+- Day AOV: ₹575.30
+- Free delivery experiment showed an increase in orders per customer and GMV per customer.
 
-## Final Recommendation
-Free delivery showed positive customer spending and revenue indicators. However, final profitability should be evaluated after accounting for delivery operating costs.
+## Project Workflow
+1. Data Cleaning
+2. Data Validation
+3. Exploratory Data Analysis
+4. Business Analysis
+5. Experiment Analysis
+6. Statistical Testing
+7. Data Visualization
+8. Business Recommendations
 
 ## Author
-Kewal Dipak Biswas
+**Kewal Dipak Biswas**
+
+GitHub: https://github.com/biswaskewal-sketch
+
+## Conclusion
+This project demonstrates practical Python data analytics skills, including data preparation, business analysis, experimentation, visualization, and data-driven decision-making.
