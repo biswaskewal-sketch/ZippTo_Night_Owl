@@ -53,3 +53,24 @@ GitHub: https://github.com/biswaskewal-sketch
 
 ## Conclusion
 This project demonstrates practical Python data analytics skills, including data preparation, business analysis, experimentation, visualization, and data-driven decision-making.
+
+
+## Project Visualizations
+
+### 1. Day vs Night Orders
+![Day vs Night Orders](reports/charts/01_day_vs_night_orders.png)
+
+### 2. Day vs Night Average Order Value
+![Day vs Night AOV](reports/charts/02_day_vs_night_aov.png)
+
+### 3. Delivery Performance
+![Delivery Performance](reports/charts/03_delivery_performance.png)
+
+### 4. Cancellation and Refund Analysis
+![Cancellation and Refund](reports/charts/04_cancellation_refund.png)
+
+### 5. Free Delivery Experiment
+![Free Delivery Experiment](reports/charts/05_free_delivery_experiment.png)
+
+### 6. Business Impact
+![Business Impact](reports/charts/06_business_impact.png)
